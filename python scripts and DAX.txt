@@ -1,0 +1,19 @@
+Time Intelligence:
+
+CalendarTable = 
+ADDCOLUMNS(
+CALENDAR(DATE(2023, 08, 01), DATE(2023, 10, 31)),
+"Year", YEAR([Date]),
+"Month", FORMAT([Date], "MMMM"),
+"Month Number", MONTH([Date]),
+"Quarter", QUARTER([Date]),
+"Weekday", WEEKDAY([Date]),
+"Day", DAY([Date])
+)
+
+Profit Margin = 
+DIVIDE(
+    SUM(Sales[Profit]),
+    SUM(Sales[Net Revenue]),
+    0
+)
